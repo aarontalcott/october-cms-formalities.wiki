@@ -2,7 +2,7 @@ Current Version - 1.0.0-alpha
 
 ## Principles
 
-Formalities is intended primarily to provide a framework to automatically generate front end forms from your configured [model fieldsa](https://octobercms.com/docs/backend/forms#form-fields) using whatever markup, styles, and widgets you desire. Secondarily, the plugin provides a lightweight default implementation of the front end form that supports the field types most commonly-used in front end forms and allows some limited customization using component properties. This default implementation is designed work within and avoid conflicts with your theme's styles.
+Formalities is intended primarily to provide a framework to automatically generate front end forms from your configured [model fields](https://octobercms.com/docs/backend/forms#form-fields) using whatever markup, styles, and widgets you desire. Secondarily, the plugin provides a lightweight default implementation of the front end form that supports the field types most commonly-used in front end forms and allows some limited customization using component properties. This default implementation is designed work within and avoid conflicts with your theme's styles.
 
 ## Usage
 
