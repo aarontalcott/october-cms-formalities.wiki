@@ -99,7 +99,7 @@ The component will render the form as defined in your YAML file using these part
 
 ## Using Your Own Templates
 
-You can override any individual partial by including your own version of it at `themes/your-theme/partials/renderform/`. For instance, say you have your own date picker widget you want to use. Just create a file at `themes/your-theme/partials/renderform/fields\datepicker.htm` and add whatever markup you need.
+You can override any individual partial by including your own version of it at `themes/your-theme/partials/renderform/`. For instance, say you have your own date picker widget you want to use. Just create a file at `themes/your-theme/partials/renderform/fields/datepicker.htm` and add whatever markup you need.
 
 If all you want is access to the fields data and the ability to submit to the component's onSave handler, just override the default.htm partial and use whatever markup you like. **Note, however, that you must include hidden inputs named `model` and `plugin` containing the value of their respective view variables.** This is how the plugin knows what model to create. 
 
