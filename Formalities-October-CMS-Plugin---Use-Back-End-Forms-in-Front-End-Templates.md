@@ -1,5 +1,3 @@
-## Formalities October CMS Plugin
-
 Current Version - 1.0.0-alpha
 
 ## Principles
