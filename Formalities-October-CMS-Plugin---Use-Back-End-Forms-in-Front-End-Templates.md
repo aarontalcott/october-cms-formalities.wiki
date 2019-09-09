@@ -74,8 +74,6 @@ Tabbed form data is restructured in the `fields` array as follows:
 
 The component also exposes an `onSave` method that attempts to create and save a new instance of the model defined in the `plugin` and `model` component properties, using the data posted from the form. 
 
-`themes/your-theme/partials/renderform/default.htm`
-
 #### The Default Form Implementation
 
 The default form implementation consists in the partials located at `/plugins/leapfrog/formalities/components/renderform`, some simple CSS, and two standalone javascript modules that enable a [date picker widget](https://github.com/xylphid/vanilla.datepicker) and a [tabs widget](https://github.com/zoltantothcom/vanilla-js-tabs). 
