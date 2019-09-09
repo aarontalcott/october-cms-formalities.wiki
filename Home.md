@@ -1,3 +1,5 @@
+# Formalities. An October CMS Plugin for Using Back End Forms in Front End Templates
+
 Current Version - 1.0.0-alpha
 
 ## Principles
