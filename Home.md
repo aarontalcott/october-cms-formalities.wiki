@@ -10,7 +10,7 @@ Formalities is intended primarily to provide a framework to automatically genera
 
 ### The `renderForm` Component
 
-The plugin exposes a component called `renderForm` that, at a minimum, 1) Parses the contents of the specified model form's YAML definition file and sets it into view variables, and 2) Provides an endpoint to save POST data into a new instance of the specified model. By default the plugin also will render the an HTML form based on the model form's YAML definition. 
+The plugin exposes a component called `renderForm` that, at a minimum, 1) Parses the contents of the specified model form's YAML definition file and sets it into view variables, and 2) Provides an endpoint to save POST data into a new instance of the specified model. By default the component also will render the an HTML form based on the model form's YAML definition. 
 
 #### Component Options
 
