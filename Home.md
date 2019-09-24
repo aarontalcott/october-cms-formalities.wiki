@@ -21,7 +21,7 @@ The plugin exposes a component called `renderForm` that, at a minimum, 1) Parses
 | `form` | The name of the fields file that defines your form. This option allows you to use a different set of fields than the default to produce your front end form. | `customfields` | No | `fields` |
 | `includeCss` | Include the CSS and JS for the default implementation. Set to `false` if you want to use your own styles and js for validation, submission, and tab behaviors. | N/A | No | true |
 | `useBrowserValidation` | Whether to add the `required` attribute to inputs representing required model attrbiutes. | N/A | No | `false` |
-| `showLabels` | Whether to render field labels. Set to `false` if you want to use placeholders instead of labels. | N/A | No | `true |
+| `showLabels` | Whether to render field labels. Set to `false` if you want to use placeholders instead of labels. | N/A | No | `true` |
 
 #### Example Component Attachment
 
